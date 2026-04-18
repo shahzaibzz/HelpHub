@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed — HelpHub AI</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <div class="navbar">
+    <a href="index.html" class="logo">HelpHub AI</a>
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="feed.html" class="active">Feed</a>
+      <a href="index.html" style="color: #ef4444;">Logout</a>
+    </div>
+  </div>
+
+  <div style="margin: 32px 0;">
+    <h1>Community Feed</h1>
+    <p style="color: var(--text-muted);">Browse and help with requests from the community</p>
+  </div>
+
+  <div class="card" style="margin-bottom: 24px;">
+    <h3>🔍 Filter Requests</h3>
+    <div class="filter-buttons" style="margin-top: 16px;">
+      <a href="feed.html" class="filter-btn active">All</a>
+      <a href="feed-coding.html" class="filter-btn">💻 Coding</a>
+      <a href="feed-design.html" class="filter-btn">🎨 Design</a>
+      <a href="feed-career.html" class="filter-btn">💼 Career</a>
+      <a href="feed-urgent.html" class="filter-btn">🔥 Urgent Only</a>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap;">
+      <h3>🔥 Need help making my portfolio responsive before demo day</h3>
+      <div><span class="tag">coding</span> <span class="tag" style="background: #fee2e2;">Urgent</span></div>
+    </div>
+    <p style="margin-top: 12px; color: var(--text-muted);">My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</p>
+    <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">Responsive</span><span class="tag">Portfolio</span></div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; flex-wrap: wrap; gap: 12px;">
+      <span><strong>Sara Noor</strong> • Karachi • 2 hours ago</span>
+      <span class="helper-count">💡 1 helper</span>
+      <a href="request-detail.html" class="btn-outline" style="padding: 6px 16px;">View Details →</a>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap;">
+      <h3>🎨 Looking for Figma feedback on a volunteer event poster</h3>
+      <div><span class="tag">design</span> <span class="tag">Medium</span></div>
+    </div>
+    <p style="margin-top: 12px; color: var(--text-muted);">I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</p>
+    <div class="tags"><span class="tag">Figma</span><span class="tag">Poster</span><span class="tag">Design Review</span></div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; flex-wrap: wrap; gap: 12px;">
+      <span><strong>Ayesha Khan</strong> • Lahore • 5 hours ago</span>
+      <span class="helper-count">💡 1 helper</span>
+      <a href="request-detail.html" class="btn-outline" style="padding: 6px 16px;">View Details →</a>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap;">
+      <h3>💼 Need mock interview support for internship applications</h3>
+      <div><span class="tag">career</span> <span class="tag" style="background: #fee2e2;">Urgent</span></div>
+    </div>
+    <p style="margin-top: 12px; color: var(--text-muted);">Applying to frontend internships and need someone to practice behavioral and technical interview questions.</p>
+    <div class="tags"><span class="tag">Interview Prep</span><span class="tag">Career</span><span class="tag">Frontend</span></div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; flex-wrap: wrap; gap: 12px;">
+      <span><strong>Sara Noor</strong> • Remote • 1 day ago</span>
+      <span class="helper-count">💡 2 helpers</span>
+      <a
